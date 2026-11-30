@@ -1,6 +1,6 @@
 <?php
 
-namespace Sunnysidep\RecentlyChanged;
+namespace Sunnysideup\RecentlyChanged;
 
 use Override;
 use SilverStripe\Core\ClassInfo;
@@ -79,7 +79,7 @@ class ChangedDataObjectsTask extends BuildTask
                     }
 
                     if ($record->hasMethod('Link')) {
-                        $link = $record->CMSEditLink();
+                        $link = $record->Link();
                     }
 
                     $cmsEditLink = $cmsEditLink ? '<a href="/' . $cmsEditLink . '">✏️</a>' : '<del>✏️</del>';
@@ -112,7 +112,7 @@ class ChangedDataObjectsTask extends BuildTask
                     }
 
                     if ($record->hasMethod('Link')) {
-                        $link = $record->CMSEditLink();
+                        $link = $record->Link();
                     }
 
                     $cmsEditLink = $cmsEditLink ? '<a href="/' . $cmsEditLink . '">✏️</a>' : '<del>✏️</del>';
