@@ -8,11 +8,9 @@
 [![License](https://poser.pugx.org/sunnysideup/recently-changed/license)](https://packagist.org/packages/sunnysideup/recently-changed)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/recently-changed/d/monthly)](https://packagist.org/packages/sunnysideup/recently-changed)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/recently-changed/classes.xhtml)
+Browse to `dev/tasks/changed-data-objects` in your browser and review the list.
 
 ## Requirements
 
